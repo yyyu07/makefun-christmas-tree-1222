@@ -1,10 +1,11 @@
 # Creative angle: the tree as an unpaid night-shift worker -- specific
 # grievances (crooked star, no water, cat) ending in a small reversal
 # where its complaint turns into the household's real Christmas wish.
+# Final line: 166 characters, one line, tree's own voice.
 
 TEXT = (
     "Three weeks I've held your crooked star, forty baubles and hot lights, "
-    "stand bone-dry, cat up me twice while you slept -- you unwrap presents, "
+    "standing bone-dry, cat up me twice while you slept -- you unwrap presents, "
     "I just want a drink."
 )
 
